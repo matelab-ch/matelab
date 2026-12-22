@@ -1,0 +1,29 @@
+draft: false
+discontinued: false
+brand: "Eos Bio"
+product: "365 Energy Mate"
+size: 330
+packaging: Glass
+caffeine: 20
+sugar: 4.7
+ingredients:
+  - "Mate-Aufguss (Wasser, Mate geröstet 0,3 %)"
+  - "Rohrzucker"
+  - "Apfelsaftkonzentrat"
+  - "Kohlensäure"
+  - "Zitronensaftkonzentrat"
+  - "karamellisierter Zucker"
+  - "Rohkaffeeextrakt"
+stores:
+  - name: "Hello Vegan"
+    url: https://www.hellovegan.ch/produkt/365-daily-energy-mate/
+    price: 2.90
+    amount: 1
+    date: 2026-12-23
+    comment: "-"
+  - name: "DrogerieMarkt24"
+    url: https://www.drogeriemarkt24.ch/products/365-daily-energy-energydrink-mate-eu-bio-330ml-431002322
+    price: 1.80
+    amount: 1
+    date: 2026-12-23
+    comment: "-"
