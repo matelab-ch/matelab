@@ -1,6 +1,6 @@
 draft: false
 discontinued: false
-brand: "Super Natural"
+brand: "Super Natural Club"
 product: "Uno Mate BIO"
 size: 330
 packaging: Can
@@ -22,7 +22,7 @@ stores:
     amount: 1
     date: 2026-12-23
     comment: "-"
-  - name: "Super Natural Club"
+  - name: "La Mise en Bière"
     url: https://lamise.ch/en/products/les-petillantes-les-petillantes-uno-mate-0-33cl-bte
     price: 61.20
     amount: 24
