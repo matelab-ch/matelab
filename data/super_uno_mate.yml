@@ -1,0 +1,30 @@
+draft: false
+discontinued: false
+brand: "Super Natural Club"
+product: "Uno Mate BIO"
+size: 330
+packaging: Can
+caffeine: 23
+sugar: 5.6
+ingredients:
+  - "Kaltaufguss 93.0% (Wasser, Mateblätter, Mateextrakt)"
+  - "Zucker (CH/DE)"
+  - "Zitronensaftkonzentrat"
+  - "Guarana-, Zitronen- und Eisenkrautextrakt"
+  - "Säuerungsmittel: Zitronensäuer"
+  - "Antioxidationsmittel: Ascorbinsäure (Vitamin C)"
+  - "natürliche Aromen (Litschi, Schwarztee)"
+  - "Kohlensäure"
+stores:
+  - name: "Hello Vegan"
+    url: https://www.hellovegan.ch/produkt/super-natural-club-uno-mate-330ml/
+    price: 2.60
+    amount: 1
+    date: 2026-12-23
+    comment: "-"
+  - name: "La Mise en Bière"
+    url: https://lamise.ch/en/products/les-petillantes-les-petillantes-uno-mate-0-33cl-bte
+    price: 61.20
+    amount: 24
+    date: 2026-12-23
+    comment: "-"
